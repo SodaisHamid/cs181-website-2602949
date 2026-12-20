@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Al Sodais Himalayan Shilajit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="index.html">Al Sodais Shilajit</a>
+      <button id="menuBtn" type="button" aria-label="Open menu">Menu</button>
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="darkBtn" type="button">Dark mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h1>Contact and Order</h1>
+      <p class="intro">Order quickly on WhatsApp, or fill in the form and we will open WhatsApp with your message ready to send.</p>
+      <p><a class="btn whatsapp-link" href="contact.html">Order on WhatsApp</a></p>
+    </section>
+
+    <section id="contactInfo" hidden>
+      <h2>Contact details</h2>
+      <ul id="contactList"></ul>
+    </section>
+
+    <section>
+      <h2>Send us a message</h2>
+      <form id="contactForm" novalidate>
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name">
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+
+        <label for="product">Product</label>
+        <select id="product" name="product">
+          <option value="">Choose a product</option>
+          <option value="Resin">Shilajit Resin</option>
+          <option value="Powder">Shilajit Powder</option>
+          <option value="Capsules">Shilajit Capsules</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+
+        <p id="formMessage" role="alert"></p>
+        <button type="submit" class="btn">Send on WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> Al Sodais Himalayan Shilajit. Built by Sodais Hamid (2602949).</p>
+    <p><a class="whatsapp-link" href="contact.html">Order on WhatsApp</a></p>
+    <p class="note">Please consult a doctor before using any supplement.</p>
+  </footer>
+  <a class="btn whatsapp-link whatsapp-float" href="contact.html">Chat on WhatsApp</a>
+  <button id="topBtn" type="button">Back to top</button>
+</body>
+</html>

@@ -1,0 +1,589 @@
+/* ===== Colour variables (light and dark) ===== */
+:root {
+  --bg: #f4f3ef;
+  --text: #25221d;
+  --card: #ffffff;
+  --border: #d9d4c7;
+  --header-bg: #2f3b2f;
+  --header-text: #ffffff;
+  --link: #1f5e3a;
+  --visited: #6b3a6b;
+  --accent: #d9a441;
+  --btn-text: #25221d;
+  --row: #ebe8de;
+  --error: #b3261e;
+  --success: #1f6b34;
+}
+
+body.dark {
+  --bg: #181a17;
+  --text: #ece7da;
+  --card: #242823;
+  --border: #44493f;
+  --header-bg: #0f110e;
+  --link: #8fd1a5;
+  --visited: #d2a8d2;
+  --row: #2d322b;
+  --error: #ff9a93;
+  --success: #8fd1a5;
+}
+
+/* ===== Base: fonts and colours set once on body ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  line-height: 1.6;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+h1, h2, h3 {
+  line-height: 1.25;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  margin-top: 0.3rem;
+  background-color: var(--accent);
+}
+
+.intro::first-letter {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+/* ===== Links (LVHA order) ===== */
+a:link {
+  color: var(--link);
+}
+
+a:visited {
+  color: var(--visited);
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+a:active {
+  color: var(--accent);
+}
+
+/* ===== Header and navigation ===== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--header-bg);
+  color: var(--header-text);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0.75rem 1rem;
+}
+
+header a:link,
+header a:visited {
+  color: var(--header-text);
+  text-decoration: none;
+}
+
+header a:hover {
+  color: var(--accent);
+}
+
+header a:active {
+  color: var(--accent);
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+nav {
+  display: none;
+  width: 100%;
+  order: 3;
+}
+
+nav.open {
+  display: block;
+}
+
+nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav > ul > li > a {
+  display: block;
+  padding: 0.4rem 0;
+}
+
+/* ===== Buttons ===== */
+button,
+.btn {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  margin: 0.25rem 0.25rem 0.25rem 0;
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  background-color: var(--accent);
+  color: var(--btn-text);
+  cursor: pointer;
+}
+
+.btn:link,
+.btn:visited {
+  color: var(--btn-text);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn:hover,
+button:hover {
+  background-color: transparent;
+  color: var(--text);
+}
+
+.btn:hover {
+  color: var(--text);
+}
+
+.btn:active {
+  color: var(--btn-text);
+}
+
+/* ===== Hero ===== */
+.hero {
+  text-align: center;
+  padding-top: 2rem;
+}
+
+#benefits {
+  scroll-margin-top: 5rem;
+}
+
+/* ===== Table ===== */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--card);
+}
+
+th, td {
+  padding: 0.6rem;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+th {
+  background-color: var(--header-bg);
+  color: var(--header-text);
+}
+
+tbody tr:nth-child(even) {
+  background-color: var(--row);
+}
+
+/* ===== Product cards (Grid) ===== */
+.controls {
+  margin-bottom: 0.75rem;
+}
+
+.filters {
+  margin-bottom: 1rem;
+}
+
+.filter-btn.active {
+  outline: 3px solid var(--text);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.card {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background-color: var(--card);
+}
+
+.card h3 {
+  margin: 0.5rem 0 0.25rem;
+}
+
+.card .category {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.card .price {
+  font-weight: 600;
+}
+
+/* ===== Form ===== */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background-color: var(--card);
+}
+
+label {
+  margin-top: 0.75rem;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+input[type="email"] {
+  border-left: 4px solid var(--accent);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid var(--accent);
+}
+
+#formMessage {
+  min-height: 1.5rem;
+  font-weight: 600;
+}
+
+#formMessage.error {
+  color: var(--error);
+}
+
+#formMessage.success {
+  color: var(--success);
+}
+
+/* ===== Footer and back-to-top ===== */
+footer {
+  padding: 1rem;
+  text-align: center;
+  background-color: var(--header-bg);
+  color: var(--header-text);
+}
+
+footer p {
+  margin: 0.25rem 0;
+}
+
+footer .note {
+  font-size: 0.85rem;
+}
+
+#topBtn {
+  display: none;
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+}
+
+#topBtn.show {
+  display: block;
+}
+
+/* ===== Outline buttons and footer links ===== */
+.btn-outline {
+  background-color: transparent;
+  color: var(--text);
+}
+
+.btn-outline:link,
+.btn-outline:visited {
+  color: var(--text);
+}
+
+.btn-outline:hover {
+  background-color: var(--accent);
+  color: var(--btn-text);
+}
+
+.btn-outline:active {
+  color: var(--btn-text);
+}
+
+footer a:link,
+footer a:visited {
+  color: var(--header-text);
+}
+
+footer a:hover,
+footer a:active {
+  color: var(--accent);
+}
+
+.center {
+  text-align: center;
+}
+
+/* ===== Home and About images ===== */
+.hero-buttons {
+  margin: 1.25rem 0;
+}
+
+.hero-img {
+  display: block;
+  width: 100%;
+  margin: 1.5rem auto 0;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* ===== Product card details ===== */
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.badge {
+  align-self: flex-start;
+  margin: 0.75rem 0 0;
+  padding: 0.1rem 0.7rem;
+  border: 1px solid var(--accent);
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+.card-desc {
+  flex: 1;
+  margin: 0.5rem 0;
+}
+
+.card-info {
+  margin: 0 0 0.75rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+}
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.card-actions .btn,
+.card-actions button {
+  margin: 0;
+  flex: 1;
+  text-align: center;
+}
+
+/* ===== Details window ===== */
+dialog {
+  width: min(520px, 92vw);
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background-color: var(--card);
+  color: var(--text);
+}
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.dialog-inner {
+  padding: 1rem;
+}
+
+#closeDialog {
+  float: right;
+  margin: 0 0 0.5rem 0.5rem;
+}
+
+#detailBody h2 {
+  margin-top: 0;
+}
+
+/* ===== Contact details ===== */
+#contactList {
+  padding-left: 1.2rem;
+}
+
+/* ===== WhatsApp button, photos and details pictures ===== */
+.whatsapp-float {
+  position: fixed;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 20;
+  margin: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.photo {
+  margin: 0;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.photo figcaption {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+#detailBody > img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.thumbs {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+
+.thumbs img {
+  width: 72px;
+  height: 54px;
+  object-fit: cover;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.thumbs img.selected {
+  border-color: var(--accent);
+}
+
+/* ===== Tablet (600px and up) ===== */
+@media (min-width: 600px) {
+  #menuBtn {
+    display: none;
+  }
+
+  nav {
+    display: block;
+    width: auto;
+    order: 0;
+  }
+
+  nav ul {
+    flex-direction: row;
+    gap: 1.25rem;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== Desktop (900px and up) ===== */
+@media (min-width: 900px) {
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  main {
+    padding: 2rem;
+  }
+}
+
+/* Product Images */
+.product-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px 12px 0 0;
+}
+
+/* Product Cards */
+.product-card {
+    overflow: hidden;
+    border-radius: 15px;
+    background: white;
+    height: 100%;
+}
+
+/* Product Grid */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .products-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+

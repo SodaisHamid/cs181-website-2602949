@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Shilajit Resin",
+    "category": "Resin",
+    "price": null,
+    "size": "Contact for available sizes",
+    "image": "images/resin.webp",
+    "description": "Premium Himalayan Shilajit in natural resin form. Explore our resin product and contact us for price and availability.",
+    "gallery": [
+      "images/resin.webp"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Shilajit Powder",
+    "category": "Powder",
+    "price": null,
+    "size": "Contact for available sizes",
+    "image": "images/powder.webp",
+    "description": "Himalayan Shilajit in powder form. Contact Al Sodais for product details, packaging and availability.",
+    "gallery": [
+      "images/powder.webp"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Shilajit Capsules",
+    "category": "Capsules",
+    "price": null,
+    "size": "Contact for available sizes",
+    "image": "images/capsules.webp",
+    "description": "Himalayan Shilajit in convenient capsule form. Contact us for packaging details and availability.",
+    "gallery": [
+      "images/capsules.webp"
+    ]
+  }
+]

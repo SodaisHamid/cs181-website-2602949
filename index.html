@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Al Sodais Himalayan Shilajit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="index.html">Al Sodais Shilajit</a>
+      <button id="menuBtn" type="button" aria-label="Open menu">Menu</button>
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="darkBtn" type="button">Dark mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Al Sodais Himalayan Shilajit</h1>
+      <p class="intro">Shilajit in three forms: resin, powder and capsules. We focus on quality, careful packaging and customer satisfaction.</p>
+      <p class="hero-buttons">
+        <a class="btn" href="gallery.html">Shop Products</a>
+        <a class="btn btn-outline" href="about.html">About Us</a>
+      </p>
+      <img class="hero-img" src="images/main-home.png" alt="Al Sodais Himalayan Shilajit resin jar in front of snow-capped Himalayan mountains">
+    </section>
+
+    <section>
+      <h2>Our Products</h2>
+      <div id="featuredList" class="card-grid"></div>
+      <p class="center"><a class="btn" href="gallery.html">View all products</a></p>
+    </section>
+
+    <section>
+      <h2>Up close</h2>
+      <div class="card-grid">
+        <figure class="photo">
+          <img src="images/resin.webp" alt="Open jar of Al Sodais Shilajit resin with a golden spoon">
+          <figcaption>Shilajit Resin</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="images/powder.webp" alt="Scoop of Al Sodais Shilajit powder">
+          <figcaption>Shilajit Powder</figcaption>
+        </figure>
+        <figure class="photo">
+          <img src="images/capsules.webp" alt="Al Sodais Shilajit capsules">
+          <figcaption>Shilajit Capsules</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Why choose Al Sodais?</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Quality</h3>
+          <p>We care about the quality of every product we sell, so you can order with confidence.</p>
+        </div>
+        <div class="card">
+          <h3>Careful packaging</h3>
+          <p>Each order is packed with care so it reaches you in good condition.</p>
+        </div>
+        <div class="card">
+          <h3>Customer satisfaction</h3>
+          <p>We answer your questions and want every customer to be happy with their order.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="benefits">
+      <h2>What is Shilajit?</h2>
+      <p>Shilajit is a dark, sticky substance found in high mountain rocks. It is traditionally used in the Himalayan region. We offer it as:</p>
+      <ul>
+        <li>Resin</li>
+        <li>Powder</li>
+        <li>Capsules</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How to order</h2>
+      <ol>
+        <li>Choose your product on the Products page.</li>
+        <li>Press Order Now to message us on WhatsApp.</li>
+        <li>We reply and confirm your order.</li>
+      </ol>
+    </section>
+  </main>
+
+  <dialog id="detailsDialog" aria-label="Product details">
+    <div class="dialog-inner">
+      <button type="button" id="closeDialog" class="btn-outline">Close</button>
+      <div id="detailBody"></div>
+    </div>
+  </dialog>
+  <footer>
+    <p>&copy; <span id="year">2026</span> Al Sodais Himalayan Shilajit. Built by Sodais Hamid (2602949).</p>
+    <p><a class="whatsapp-link" href="contact.html">Order on WhatsApp</a></p>
+    <p class="note">Please consult a doctor before using any supplement.</p>
+  </footer>
+  <a class="btn whatsapp-link whatsapp-float" href="contact.html">Chat on WhatsApp</a>
+  <button id="topBtn" type="button">Back to top</button>
+</body>
+</html>

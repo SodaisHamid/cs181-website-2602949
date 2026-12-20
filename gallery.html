@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Al Sodais Himalayan Shilajit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="index.html">Al Sodais Shilajit</a>
+      <button id="menuBtn" type="button" aria-label="Open menu">Menu</button>
+      <nav id="mainNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="darkBtn" type="button">Dark mode</button>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h1>Our Products</h1>
+      <p class="intro">Choose a category or search by name. Press Order Now to order on WhatsApp.</p>
+
+      <div class="controls">
+        <label for="searchBox">Search products</label>
+        <input type="text" id="searchBox" placeholder="Type a product name">
+      </div>
+
+      <div class="filters">
+        <button type="button" class="filter-btn active" data-category="All">All</button>
+        <button type="button" class="filter-btn" data-category="Resin">Resin</button>
+        <button type="button" class="filter-btn" data-category="Powder">Powder</button>
+        <button type="button" class="filter-btn" data-category="Capsules">Capsules</button>
+      </div>
+
+      <div id="productList" class="card-grid"></div>
+    </section>
+  </main>
+
+  <dialog id="detailsDialog" aria-label="Product details">
+    <div class="dialog-inner">
+      <button type="button" id="closeDialog" class="btn-outline">Close</button>
+      <div id="detailBody"></div>
+    </div>
+  </dialog>
+  <footer>
+    <p>&copy; <span id="year">2026</span> Al Sodais Himalayan Shilajit. Built by Sodais Hamid (2602949).</p>
+    <p><a class="whatsapp-link" href="contact.html">Order on WhatsApp</a></p>
+    <p class="note">Please consult a doctor before using any supplement.</p>
+  </footer>
+  <a class="btn whatsapp-link whatsapp-float" href="contact.html">Chat on WhatsApp</a>
+  <button id="topBtn" type="button">Back to top</button>
+</body>
+</html>
